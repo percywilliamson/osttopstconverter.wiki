@@ -1,20 +1,20 @@
 
 Planning to move a mailbox in your exchange server from one administrative group to another? The outlook profile associated with the mailbox is unlikely to work properly. There is a nifty tool that can possibly fix this issue known as Exchange Profile Update (ExProfre.exe).However the tool does not always guarentee results espeacially in instances where synchronisation issues remain a key bottleneck. In most such cases a conversion of Offline storage table (OST) file could be necessary in order to address the issue once and for all. 
 
-Some commong synchronisation scenarios that could occurr are as follows;
+* Some commong synchronisation scenarios that could occurr are as follows;
 
--The outlook program has encountered synchronisation problems
+* The outlook program has encountered synchronization problems
 
--MS Outlook security settings failed to synchronise
+* MS Outlook security settings failed to synchronize
 
--synchronisation log mentions one or more sync errors 
+* Synchronisation log mentions one or more sync errors 
 
--All Public folder sections aren't synced properly
+* All Public folder sections aren't synced properly
 
 Upon examining the exchange server logs in such a scenario one may find the follwoing 
 
-05:13:32 [80070057-501-80070057-550]
-05:13:32 The client operation failed.
+`05:13:32 [80070057-501-80070057-550]`
+`05:13:32 The client operation failed.`
 
 
 This is caused by outlook being unable to locate the public folders as moving from one administrative group to another has resulted in changes in entryid values.
